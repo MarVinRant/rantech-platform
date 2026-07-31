@@ -1,0 +1,117 @@
+﻿:root {
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+  --background: 210 64% 98%;
+  --foreground: 216 56% 12%;
+  --surface: 0 0% 100%;
+  --surface-foreground: 216 56% 12%;
+  --surface-alt: 215 38% 95%;
+  --card: 0 0% 100%;
+  --card-foreground: 216 56% 12%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 216 56% 12%;
+  --primary: 214 78% 17%;
+  --primary-foreground: 45 72% 82%;
+  --secondary: 215 28% 92%;
+  --secondary-foreground: 216 56% 12%;
+  --muted: 215 24% 92%;
+  --muted-foreground: 216 14% 42%;
+  --accent: 39 53% 51%;
+  --accent-foreground: 216 56% 12%;
+  --brand: 39 53% 51%;
+  --brand-foreground: 216 56% 12%;
+  --info: 203 82% 43%;
+  --info-foreground: 0 0% 100%;
+  --success: 155 58% 34%;
+  --success-foreground: 0 0% 100%;
+  --warning: 37 92% 43%;
+  --warning-foreground: 216 56% 12%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 215 22% 84%;
+  --input: 215 22% 84%;
+  --ring: 39 53% 51%;
+  --overlay: 216 56% 8% / 0.64;
+
+  --radius: 0.5rem;
+  --radius-control: 0.5rem;
+  --radius-card: 0.875rem;
+  --radius-surface: 1.25rem;
+  --radius-modal: 1.5rem;
+  --shadow-soft: 0 16px 48px hsl(216 56% 12% / 0.08);
+  --shadow-glow: 0 0 48px hsl(39 53% 51% / 0.18);
+  --shadow-raised: 0 20px 60px hsl(216 56% 12% / 0.14);
+  --shadow-focus: 0 0 0 3px hsl(39 53% 51% / 0.32);
+
+  --container-content: 72rem;
+  --container-wide: 87.5rem;
+  --page-gutter: clamp(1rem, 3vw, 2rem);
+  --section-space: clamp(4.5rem, 10vw, 8rem);
+  --grid-gap: clamp(1rem, 2vw, 1.5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: clamp(1.5rem, 2vw, 1.875rem);
+  --text-3xl: clamp(1.875rem, 3vw, 2.5rem);
+  --text-4xl: clamp(2.25rem, 5vw, 4rem);
+  --leading-tight: 1.08;
+  --leading-body: 1.6;
+  --grid-columns: 12;
+  --motion-duration-fast: 160ms;
+  --motion-duration-base: 280ms;
+  --motion-duration-slow: 640ms;
+  --motion-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.dark {
+  --background: 214 72% 7%;
+  --foreground: 42 35% 94%;
+  --surface: 214 62% 10%;
+  --surface-foreground: 42 35% 94%;
+  --surface-alt: 214 49% 13%;
+  --card: 214 62% 10%;
+  --card-foreground: 42 35% 94%;
+  --popover: 214 62% 10%;
+  --popover-foreground: 42 35% 94%;
+  --primary: 42 35% 94%;
+  --primary-foreground: 214 72% 7%;
+  --secondary: 214 44% 14%;
+  --secondary-foreground: 42 35% 94%;
+  --muted: 214 44% 14%;
+  --muted-foreground: 217 16% 68%;
+  --accent: 39 60% 58%;
+  --accent-foreground: 214 72% 7%;
+  --brand: 39 60% 58%;
+  --brand-foreground: 214 72% 7%;
+  --info: 199 89% 62%;
+  --info-foreground: 214 72% 7%;
+  --success: 155 58% 50%;
+  --success-foreground: 214 72% 7%;
+  --warning: 41 92% 62%;
+  --warning-foreground: 214 72% 7%;
+  --destructive: 0 63% 46%;
+  --destructive-foreground: 42 35% 94%;
+  --border: 214 32% 20%;
+  --input: 214 32% 20%;
+  --ring: 39 60% 58%;
+  --overlay: 214 72% 3% / 0.76;
+  --shadow-soft: 0 20px 64px hsl(0 0% 0% / 0.28);
+  --shadow-glow: 0 0 56px hsl(39 60% 58% / 0.16);
+  --shadow-raised: 0 28px 80px hsl(0 0% 0% / 0.42);
+  --shadow-focus: 0 0 0 3px hsl(39 60% 58% / 0.32);
+}
+
