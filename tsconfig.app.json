@@ -14,12 +14,14 @@
     "moduleResolution": "Bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
+    "allowImportingTsExtensions": true,
     "noEmit": true,
     "jsx": "react-jsx",
     "ignoreDeprecations": "6.0",
     "baseUrl": ".",
     "paths": {
       "@/*": ["src/*"],
+      "@growth/*": ["supabase/functions/_shared/diagnostic/*"],
       "@app/*": ["src/app/*"],
       "@assets/*": ["src/assets/*"],
       "@components/*": ["src/components/*"],
@@ -34,5 +36,5 @@
       "@types/*": ["src/types/*"]
     }
   },
-  "include": ["src"]
+  "include": ["src", "supabase/functions/_shared/diagnostic"]
 }

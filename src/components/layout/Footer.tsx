@@ -1,9 +1,8 @@
 ﻿import { navigationConfig, type NavigationItem } from "@/config/navigation";
 import { siteConfig } from "@/config/site";
-import type { AppPath } from "@/config/routes";
 import { socialConfig } from "@/config/social";
 import { Button } from "@/components/ui";
-import { navigate } from "@/lib/router";
+import { navigateToHref } from "@/lib/router";
 import { Logo } from "./Logo";
 function FooterLink({ item }: { item: NavigationItem }) {
   return (
@@ -11,7 +10,7 @@ function FooterLink({ item }: { item: NavigationItem }) {
       href={item.href}
       onClick={(event) => {
         event.preventDefault();
-        navigate(item.href as AppPath);
+        navigateToHref(item.href);
       }}
       className="rounded-sm text-sm text-muted-foreground transition hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
@@ -38,7 +37,7 @@ export function Footer() {
             variant="outline"
             size="sm"
             className="mt-5"
-            onClick={() => navigate(cta.href as AppPath)}
+            onClick={() => navigateToHref(cta.href)}
           >
             {cta.label}
           </Button>
@@ -50,7 +49,7 @@ export function Footer() {
             className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3"
           >
             {navigationConfig.footer.map((item) => (
-              <FooterLink key={item.route} item={item} />
+              <FooterLink key={item.href} item={item} />
             ))}
           </nav>
         </div>
@@ -69,6 +68,10 @@ export function Footer() {
             >
               {siteConfig.contact.phone}
             </a>
+            <p className="text-sm text-muted-foreground">
+              {siteConfig.contact.location}
+            </p>
+            <p className="text-sm text-muted-foreground">{siteConfig.contact.hours}</p>
             {socialLinks.length > 0 && (
               <div className="flex gap-4">
                 {socialLinks.map((item) => (

@@ -1,6 +1,7 @@
 ﻿import { ArrowUpRight, Layers3 } from "lucide-react";
-import { Badge, Button, Card, Heading } from "@/components/ui";
+import { Badge, buttonVariants, Card, Heading } from "@/components/ui";
 import type { PortfolioCase } from "@/content/home";
+import { trackEvent } from "@/services/analytics/trackEvent";
 import { PortfolioStatus } from "./PortfolioStatus";
 export interface PortfolioCardProps {
   item: PortfolioCase;
@@ -79,10 +80,16 @@ export function PortfolioCard({ item, labels }: PortfolioCardProps) {
             </dd>
           </div>
         </dl>
-        <Button variant="ghost" size="sm" disabled className="mt-7 self-start">
+        <a
+          className={`${buttonVariants({ variant: "ghost", size: "sm" })} mt-7 self-start`}
+          href={item.cta.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackEvent("portfolio_case_click", { case_id: item.id })}
+        >
           {item.cta.label}
           <ArrowUpRight aria-hidden className="size-4" />
-        </Button>
+        </a>
       </div>
     </Card>
   );

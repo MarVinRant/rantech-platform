@@ -62,3 +62,27 @@ RC1 consolida a Home institucional da RanTech como uma experiência de posiciona
 3. Cases reais e social card final.
 4. Integrações de CRM, automação e analytics em sprints aprovadas.
 5. Prerender/SSR e monitoramento de Web Vitals.
+
+## Atualização de 30/07/2026 — V1 funcional local
+
+### Concluído
+
+- Identidade Visual V2 aplicada com logo, favicon, paleta e tipografia aprovados.
+- Rotas funcionais `/`, `/diagnostico` e `/privacidade`; navegação da Home por âncoras.
+- Diagnóstico de 7 perguntas, captura com consentimento, resultado por pilares, recomendações e fallback explícito.
+- Growth Engine `1.0.0` determinístico e compartilhado entre frontend e Edge Function.
+- Migrations para leads, respostas, scores, recomendações, histórico de pipeline, rate limit e `lead_overview`.
+- RLS fechado para acesso anônimo, gravação atômica/idempotente e score recalculado no servidor.
+- Turnstile, honeypot, limite de tentativas, validação de origem e mensagem segura para WhatsApp.
+- Social card 1200×630, configuração SPA da Vercel, README e checklist de go-live.
+- Build de produção, lint sem erros, 10 testes automatizados e inspeção visual desktop/mobile aprovados localmente.
+
+### Dependências externas antes do go-live
+
+1. Criar/selecionar Supabase, aplicar migrations, implantar a Edge Function e configurar secrets.
+2. Criar Cloudflare Turnstile e configurar site key/secret.
+3. Criar preview na Vercel e preencher as variáveis descritas no README.
+4. Fornecer ou conectar os repositórios e URLs de Rango da Hora, Ateliê Rantigueri e Barbearia JC. Nenhum case foi publicado sem verificação de autoria, estado e autorização.
+5. Confirmar os dados jurídicos definitivos da controladora e validar a minuta LGPD.
+6. Aprovar separadamente qualquer ativação de GA4 ou Meta Pixel; a camada de eventos existe, mas provedores externos permanecem desligados.
+7. Fazer o teste ponta a ponta no preview com Supabase/Turnstile reais e executar Lighthouse nesse ambiente.

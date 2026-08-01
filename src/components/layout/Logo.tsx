@@ -1,7 +1,9 @@
-﻿import { siteConfig } from "@/config/site";
+import logoDark from "@/assets/brand/official/logo-horizontal-dark.svg";
+import logoLight from "@/assets/brand/official/logo-horizontal-light.svg";
 import { appRoutes } from "@/config/routes";
 import { navigate } from "@/lib/router";
-/** Brand link used by global navigation surfaces. */
+
+/** Official RanTech brand link, respecting the approved light and dark artwork. */
 export function Logo() {
   return (
     <a
@@ -10,15 +12,23 @@ export function Logo() {
         event.preventDefault();
         navigate(appRoutes.home);
       }}
-      className="inline-flex items-center gap-2 rounded-[var(--radius-control)] text-lg font-semibold tracking-[-.03em] text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+      className="inline-flex min-w-[120px] rounded-[var(--radius-control)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
     >
-      <span
-        aria-hidden
-        className="grid size-8 place-items-center rounded-md bg-brand text-sm font-bold text-brand-foreground"
-      >
-        R
-      </span>
-      <span>{siteConfig.shortName}</span>
+      <img
+        src={logoDark}
+        alt="RanTech"
+        width="149"
+        height="40"
+        className="h-10 w-auto dark:hidden"
+      />
+      <img
+        src={logoLight}
+        alt=""
+        aria-hidden="true"
+        width="149"
+        height="40"
+        className="hidden h-10 w-auto dark:block"
+      />
     </a>
   );
 }

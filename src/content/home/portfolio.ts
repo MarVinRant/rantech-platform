@@ -1,4 +1,4 @@
-﻿import type { HomeCta } from "./types";
+import type { HomeCta } from "./types";
 
 export type PortfolioStatus = "Publicado" | "Em desenvolvimento" | "Em breve";
 export type PortfolioCase = {
@@ -10,7 +10,10 @@ export type PortfolioCase = {
   solution: string;
   technologies: string[];
   status: PortfolioStatus;
-  cta: HomeCta;
+  cta: {
+    label: string;
+    href: string;
+  };
   isPlaceholder: boolean;
 };
 
@@ -32,7 +35,7 @@ export const portfolioContent: {
   title:
     "Um bom case mostra o contexto, a decisão e a entrega — não apenas uma tela bonita.",
   description:
-    "A biblioteca de cases da RanTech está em construção. Cada projeto publicado mostrará o problema, a solução aplicada e o que foi entregue, com a transparência necessária para avaliar o trabalho.",
+    "Conheça projetos próprios e soluções digitais desenvolvidas para transformar necessidades reais em experiências claras, úteis e prontas para evoluir.",
   labels: {
     context: "Contexto",
     challenge: "Desafio",
@@ -41,40 +44,82 @@ export const portfolioContent: {
   },
   cases: [
     {
-      id: "case-01",
-      category: "Próximo case público",
-      name: "Case em preparação",
+      id: "content-studio",
+      category: "Ferramenta interna RanTech",
+      name: "RanTech Content Studio",
       context:
-        "Este espaço será preenchido quando um projeto real puder ser apresentado com autorização e contexto.",
+        "A produção de posts, carrosséis e stories precisava ganhar velocidade sem perder a consistência da identidade RanTech.",
       challenge:
-        "O desafio será descrito a partir da necessidade real do negócio, sem simplificações ou métricas artificiais.",
+        "Transformar regras de marca e templates editoriais em um fluxo visual reutilizável, sem depender de um processo manual diferente a cada publicação.",
       solution:
-        "A solução mostrará as decisões de experiência, processo ou tecnologia tomadas para aquele cenário.",
-      technologies: ["Definidas conforme a necessidade do projeto"],
-      status: "Em breve",
-      cta: { label: "Case em preparação", destination: "portfolio" },
-      isPlaceholder: true
+        "Aplicação local-first com biblioteca de projetos, dez famílias de templates, temas de marca e exportação de peças em PNG ou ZIP.",
+      technologies: ["React 19", "TypeScript", "Vite", "IndexedDB"],
+      status: "Publicado",
+      cta: {
+        label: "Conhecer ferramenta",
+        href: "https://rantech-content-studio.vercel.app/"
+      },
+      isPlaceholder: false
     },
     {
-      id: "case-02",
-      category: "Próximo case público",
-      name: "Case em preparação",
+      id: "atelie-rantigueri",
+      category: "Site institucional e comercial",
+      name: "Ateliê Rantigueri",
       context:
-        "Este espaço está reservado para uma futura entrega da RanTech que possa ser documentada com clareza.",
+        "Um negócio artesanal precisava apresentar seu cuidado, suas possibilidades de personalização e o valor afetivo de cada entrega.",
       challenge:
-        "O contexto e o desafio serão publicados somente quando representarem fielmente a situação do projeto.",
+        "Traduzir uma produção feita à mão em uma experiência digital acolhedora, organizada e preparada para receber pedidos de orçamento.",
       solution:
-        "A entrega, o aprendizado e os próximos passos serão apresentados de forma verificável.",
-      technologies: ["Definidas conforme a necessidade do projeto"],
-      status: "Em breve",
-      cta: { label: "Case em preparação", destination: "portfolio" },
-      isPlaceholder: true
+        "Landing page responsiva com narrativa de marca, apresentação das soluções, bastidores do processo e caminhos diretos para orçamento.",
+      technologies: ["React", "Vite", "JavaScript", "CSS"],
+      status: "Publicado",
+      cta: {
+        label: "Visitar projeto",
+        href: "https://atelie-rantigueri.vercel.app/"
+      },
+      isPlaceholder: false
+    },
+    {
+      id: "barbearia-jc",
+      category: "Presença digital local",
+      name: "Barbearia JC",
+      context:
+        "A barbearia precisava fortalecer sua presença digital e facilitar a descoberta dos serviços por novos clientes da região.",
+      challenge:
+        "Levar elementos da identidade já usada nas redes sociais para uma experiência profissional, responsiva e simples de navegar.",
+      solution:
+        "Site com serviços, galeria, equipe, planos de assinatura e contato rápido pelo WhatsApp, organizado para apoiar confiança e conversão.",
+      technologies: ["React", "Vite", "JavaScript", "Vercel"],
+      status: "Publicado",
+      cta: {
+        label: "Visitar projeto",
+        href: "https://barbearia-jc-2.vercel.app/"
+      },
+      isPlaceholder: false
+    },
+    {
+      id: "portfolio-interativo",
+      category: "Experiência de marca pessoal",
+      name: "Portfólio interativo",
+      context:
+        "O portfólio precisava ir além de um currículo digital e demonstrar, na própria navegação, domínio de interface, movimento e experiência do usuário.",
+      challenge:
+        "Criar uma experiência memorável no desktop sem comprometer clareza, velocidade e usabilidade em dispositivos móveis.",
+      solution:
+        "Interface inspirada em sistemas operacionais, elementos arrastáveis, galeria de projetos e contato via WhatsApp, com comportamento adaptado ao mobile.",
+      technologies: ["HTML5", "CSS3", "JavaScript", "GitHub Pages"],
+      status: "Publicado",
+      cta: {
+        label: "Visitar portfólio",
+        href: "https://marvinrant.github.io/Portifolio/"
+      },
+      isPlaceholder: false
     }
   ],
   cta: {
-    label: "Acompanhar os próximos projetos",
-    destination: "portfolio",
-    microcopy: "Os primeiros estudos serão publicados com contexto e transparência."
+    label: "Fazer meu diagnóstico",
+    destination: "diagnostic",
+    microcopy: "Descubra qual solução faz mais sentido para o momento do seu negócio."
   },
   bridge:
     "Se o seu cenário ainda não está em um case, o diagnóstico ajuda a começar pela conversa certa."

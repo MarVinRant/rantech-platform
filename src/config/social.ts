@@ -1,9 +1,9 @@
 export const socialConfig = {
   whatsapp: {
-    number: "5511999999999",
+    number: "5511987291623",
     defaultMessage:
-      "Ola, quero solicitar um diagnostico da presenca digital da minha empresa."
+      "Olá! Vim pelo site da RanTech e gostaria de conversar sobre soluções digitais para o meu negócio."
   },
-  instagram: "",
-  linkedin: ""
+  instagram: "https://www.instagram.com/rantechbr/",
+  linkedin: "https://www.linkedin.com/in/marcos-rantigueri/"
 } as const;

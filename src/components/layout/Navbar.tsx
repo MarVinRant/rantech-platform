@@ -2,9 +2,8 @@
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui";
 import { navigationConfig, type NavigationItem } from "@/config/navigation";
-import type { AppPath } from "@/config/routes";
 import { cn } from "@/lib/cn";
-import { navigate, usePathname } from "@/lib/router";
+import { navigateToHref, usePathname } from "@/lib/router";
 import { Logo } from "./Logo";
 
 function NavLink({
@@ -24,7 +23,7 @@ function NavLink({
       aria-current={active ? "page" : undefined}
       onClick={(event) => {
         event.preventDefault();
-        navigate(item.href as AppPath);
+        navigateToHref(item.href);
         onNavigate?.();
       }}
       className={cn(
@@ -71,14 +70,14 @@ export function Navbar() {
           className="hidden items-center gap-1 lg:flex"
         >
           {navigationConfig.primary.map((item) => (
-            <NavLink key={item.route} item={item} active={pathname === item.href} />
+            <NavLink key={item.href} item={item} active={pathname === item.href} />
           ))}
         </nav>
         <div className="hidden lg:block">
           <Button
             variant="diagnostic"
             size="sm"
-            onClick={() => navigate(cta.href as AppPath)}
+            onClick={() => navigateToHref(cta.href)}
           >
             {cta.label}
           </Button>
@@ -110,7 +109,7 @@ export function Navbar() {
           >
             {navigationConfig.primary.map((item) => (
               <NavLink
-                key={item.route}
+                key={item.href}
                 item={item}
                 active={pathname === item.href}
                 mobile
@@ -121,7 +120,7 @@ export function Navbar() {
               variant="diagnostic"
               className="mt-2 w-full"
               onClick={() => {
-                navigate(cta.href as AppPath);
+                navigateToHref(cta.href);
                 setOpen(false);
               }}
             >

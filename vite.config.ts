@@ -7,6 +7,7 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "src"),
+      "@growth": path.resolve(__dirname, "supabase/functions/_shared/diagnostic"),
       "@app": path.resolve(__dirname, "src/app"),
       "@assets": path.resolve(__dirname, "src/assets"),
       "@components": path.resolve(__dirname, "src/components"),

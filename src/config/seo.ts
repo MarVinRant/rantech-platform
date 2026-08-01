@@ -2,11 +2,11 @@
 import type { SeoConfig } from "@/types/seo";
 
 export const seoConfig = {
-  titleTemplate: "%s | RanTech Solutions",
-  defaultTitle: "RanTech Solutions | Presença digital com propósito",
+  titleTemplate: "%s | RanTech",
+  defaultTitle: "RanTech | Presença digital com propósito",
   robots: "index, follow",
   favicons: [{ rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
-  socialImage: new URL("/social-card.svg", siteConfig.url).toString()
+  socialImage: new URL("/social-card.png", siteConfig.url).toString()
 } as const;
 
 export const defaultSeo: SeoConfig = {

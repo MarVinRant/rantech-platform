@@ -1,10 +1,10 @@
-﻿export const appRoutes = {
+export const appRoutes = {
   home: "/",
-  services: "/servicos",
-  portfolio: "/portfolio",
+  services: "/#servicos",
+  portfolio: "/#projetos",
+  contact: "/#contato",
   diagnostic: "/diagnostico",
-  about: "/sobre",
-  contact: "/contato"
+  privacy: "/privacidade"
 } as const;
 
 export type RouteKey = keyof typeof appRoutes;

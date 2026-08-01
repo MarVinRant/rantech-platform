@@ -1,1 +1,15 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#07111f"/><path d="M18 48V16h15c9 0 15 5 15 13 0 5-3 9-8 11l9 8H38l-8-7h-3v7H18Zm9-15h6c4 0 6-2 6-5s-2-5-6-5h-6v10Z" fill="#d8ad58"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">RanTech — Soluções digitais para crescer com clareza</title>
+  <desc id="description">Cartão de compartilhamento oficial da RanTech.</desc>
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#168FF2" stroke-opacity=".08"/></pattern>
+    <radialGradient id="focus" cx="78%" cy="48%" r="52%"><stop offset="0" stop-color="#168FF2" stop-opacity=".16"/><stop offset="1" stop-color="#071827" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#071827"/><rect width="1200" height="630" fill="url(#grid)"/><rect width="1200" height="630" fill="url(#focus)"/>
+  <image href="brand/logo-horizontal-light.svg" x="72" y="58" width="300" height="81"/>
+  <g fill="none" stroke="#168FF2" stroke-width="3"><path d="M806 180h112v65h96v88h92" opacity=".85"/><path d="M760 315h112v92h104v70h130" opacity=".55"/><path d="M884 126v54M1014 333v72M976 477v52" opacity=".65"/></g>
+  <g fill="#168FF2"><circle cx="806" cy="180" r="7"/><circle cx="918" cy="245" r="7"/><circle cx="1014" cy="333" r="7"/><circle cx="1106" cy="333" r="7"/><circle cx="760" cy="315" r="7"/><circle cx="872" cy="407" r="7"/><circle cx="976" cy="477" r="7"/><circle cx="1106" cy="477" r="7"/></g>
+  <circle cx="884" cy="126" r="8" fill="#D6B45C"/>
+  <text x="72" y="270" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="58" font-weight="600" letter-spacing="-1.5"><tspan x="72">Soluções digitais para</tspan><tspan x="72" dy="72">crescer com clareza.</tspan></text>
+  <rect x="72" y="474" width="96" height="5" fill="#168FF2"/>
+</svg>

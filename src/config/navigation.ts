@@ -1,27 +1,21 @@
-﻿import { appRoutes, type RouteKey } from "@/config/routes";
+import { appRoutes } from "@/config/routes";
 
-export type NavigationItem = { label: string; route: RouteKey; href: string };
-
-const item = (label: string, route: RouteKey): NavigationItem => ({
-  label,
-  route,
-  href: appRoutes[route]
-});
+export type NavigationItem = { label: string; href: string };
 
 export const navigationConfig = {
   primary: [
-    item("Serviços", "services"),
-    item("Portfólio", "portfolio"),
-    item("Sobre", "about"),
-    item("Contato", "contact")
+    { label: "Serviços", href: "/#servicos" },
+    { label: "Projetos", href: "/#projetos" },
+    { label: "Método", href: "/#metodo" },
+    { label: "Contato", href: "/#contato" }
   ],
   footer: [
-    item("Início", "home"),
-    item("Serviços", "services"),
-    item("Portfólio", "portfolio"),
-    item("Diagnóstico", "diagnostic"),
-    item("Sobre", "about"),
-    item("Contato", "contact")
+    { label: "Início", href: appRoutes.home },
+    { label: "Serviços", href: "/#servicos" },
+    { label: "Projetos", href: "/#projetos" },
+    { label: "Diagnóstico", href: appRoutes.diagnostic },
+    { label: "Privacidade", href: appRoutes.privacy },
+    { label: "Contato", href: "/#contato" }
   ],
-  cta: item("Solicitar diagnóstico", "diagnostic")
+  cta: { label: "Fazer diagnóstico", href: appRoutes.diagnostic }
 } as const;

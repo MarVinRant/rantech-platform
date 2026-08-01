@@ -32,9 +32,9 @@ const page = (
 });
 export const pageSeo: Record<RouteKey, SeoConfig> = {
   home: page(appRoutes.home, "Presença digital com propósito", homeStructuredData),
-  services: page(appRoutes.services, "Serviços"),
-  portfolio: page(appRoutes.portfolio, "Portfólio"),
-  diagnostic: page(appRoutes.diagnostic, "Diagnóstico"),
-  about: page(appRoutes.about, "Sobre"),
-  contact: page(appRoutes.contact, "Contato")
+  services: page(appRoutes.home, "Presença digital com propósito", homeStructuredData),
+  portfolio: page(appRoutes.home, "Presença digital com propósito", homeStructuredData),
+  contact: page(appRoutes.home, "Presença digital com propósito", homeStructuredData),
+  diagnostic: page(appRoutes.diagnostic, "Diagnóstico de crescimento"),
+  privacy: page(appRoutes.privacy, "Política de privacidade")
 };
