@@ -107,7 +107,6 @@ export function DiagnosticPage() {
       const saved = await submitDiagnostic({
         lead,
         answers,
-        result: calculated,
         turnstileToken: turnstileToken || undefined,
         idempotencyKey: idempotencyKey.current,
         startedAt: startedAt.current,
@@ -213,8 +212,8 @@ export function DiagnosticPage() {
               O resultado foi calculado, mas ainda não foi salvo.
             </p>
             <p className="mt-1 text-sm text-muted-foreground">
-              {error} Você pode tentar novamente ou seguir pelo WhatsApp sabendo que não
-              haverá código vinculado no banco.
+              {error} Tente novamente para registrar o diagnóstico antes de continuar
+              pelo WhatsApp.
             </p>
           </Card>
         )}
@@ -241,18 +240,6 @@ export function DiagnosticPage() {
               }}
             >
               Tentar salvar novamente
-            </Button>
-          )}
-          {!receipt && error && (
-            <Button
-              variant="outline"
-              size="lg"
-              onClick={() => {
-                trackEvent("whatsapp_click", { saved: false });
-                window.open(whatsappUrl, "_blank", "noopener,noreferrer");
-              }}
-            >
-              Continuar pelo WhatsApp mesmo assim
             </Button>
           )}
           <Button variant="ghost" onClick={() => window.location.reload()}>

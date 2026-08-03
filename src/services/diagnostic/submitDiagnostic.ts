@@ -1,14 +1,9 @@
-import type {
-  DiagnosticAnswers,
-  DiagnosticLead,
-  DiagnosticResult
-} from "@growth/types.ts";
+import type { DiagnosticAnswers, DiagnosticLead } from "@growth/types.ts";
 import { getSupabaseClient } from "@/services/supabase/client";
 
 export type DiagnosticSubmission = {
   lead: DiagnosticLead;
   answers: DiagnosticAnswers;
-  result: DiagnosticResult;
   turnstileToken?: string;
   idempotencyKey: string;
   startedAt: string;
@@ -20,7 +15,7 @@ export type DiagnosticSubmission = {
   };
 };
 
-export type DiagnosticReceipt = { leadId: string; shortCode: string };
+export type DiagnosticReceipt = { shortCode: string };
 
 export async function submitDiagnostic(
   submission: DiagnosticSubmission
@@ -32,8 +27,7 @@ export async function submitDiagnostic(
       headers: { "x-idempotency-key": submission.idempotencyKey }
     }
   );
-  if (error) throw new Error(error.message || "Não foi possível salvar o diagnóstico.");
-  if (!data?.leadId || !data.shortCode)
-    throw new Error("O servidor não confirmou o salvamento.");
+  if (error) throw new Error("Não foi possível salvar o diagnóstico com segurança.");
+  if (!data?.shortCode) throw new Error("O servidor não confirmou o salvamento.");
   return data;
 }

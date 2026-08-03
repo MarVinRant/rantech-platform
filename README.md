@@ -37,6 +37,8 @@ O código separa conteúdo, apresentação, regras do diagnóstico, integraçõe
 
 As gravações são atômicas e idempotentes. O banco utiliza Row Level Security com acesso público fechado; o cliente não possui permissão direta para consultar ou escrever leads. A entrada pública passa por uma Edge Function com validação própria.
 
+O código pode permanecer público para portfólio e avaliação técnica sem tornar pública a operação: dados reais vivem somente no projeto privado do Supabase, segredos ficam nos ambientes protegidos e o navegador recebe apenas configurações publicáveis. Consulte a [política de segurança](SECURITY.md) e o [manual da plataforma](docs/MANUAL_DA_PLATAFORMA.md).
+
 ### Segurança em camadas
 
 - Cloudflare Turnstile validado no servidor por ação, domínio e IP.
